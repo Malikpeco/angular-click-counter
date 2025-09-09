@@ -1,0 +1,42 @@
+.parent{
+    position: relative;
+    left: 23%;
+    background-color: bisque;
+    width: 1000px;
+    border-color:black;
+    border-style: solid;
+
+}
+
+
+h2{
+    font-size: 5em;
+}
+
+
+button{
+    position: relative;
+        
+    width: 130px;
+    height: 40px;
+    font-weight: 900;
+    border: solid black;
+    
+}
+
+.buttons{
+    display: flex;
+    justify-content: space-around;
+    width: 50%;
+    margin: 0 auto;
+    margin-bottom: 15px;
+    
+}
+
+#b1{
+}
+#b2{
+}
+#b3{
+    
+}
